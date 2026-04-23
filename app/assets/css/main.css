@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'PPAcma';
+  src: url('/font/PPAcma-Book.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Fondo global con rayado diagonal — se ve durante las transiciones
+   de perspectiva cuando las secciones hacen scale y dejan ver atrás. */
+body {
+  font-family: 'PPAcma', system-ui, sans-serif;
+  background-color: #e6e3ec;
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(10, 10, 10, 0.055) 0 1px,
+    transparent 1px 16px
+  );
+  background-attachment: fixed;
+}
